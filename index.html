@@ -276,6 +276,14 @@
   .lg-item{ display:flex; align-items:center; gap:7px; }
   .lg-sw{ width:12px; height:12px; border-radius:2px; flex-shrink:0; }
 
+  /* group rooms reference */
+  .group-rooms{ margin-top:28px; border:1px solid var(--hairline); border-radius:3px; padding:16px 20px; background:rgba(20,25,31,0.03); }
+  .group-rooms-title{ font-family:'IBM Plex Mono',monospace; font-size:10px; text-transform:uppercase; letter-spacing:0.1em; color:var(--ink-soft); margin:0 0 10px; }
+  .group-rooms-list{ list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:5px 32px; }
+  .group-rooms-list li{ display:flex; justify-content:space-between; align-items:baseline; gap:8px; font-size:12.5px; padding:3px 0; border-bottom:1px solid var(--hairline); }
+  .gr-topic{ font-weight:500; color:var(--ink); white-space:nowrap; }
+  .gr-room{ font-family:'IBM Plex Mono',monospace; font-size:10.5px; color:var(--ink-soft); text-align:right; }
+
   /* ---------- SPEAKERS ---------- */
   .speaker-group-title{
     font-family:'IBM Plex Mono', monospace;
@@ -745,6 +753,18 @@
         </div>
 
       </div>
+    </div>
+
+    <div class="group-rooms">
+      <p class="group-rooms-title">Group discussion rooms</p>
+      <ul class="group-rooms-list">
+        <li><span class="gr-topic">Cryptanalysis</span><span class="gr-room">ASU Seminar Room, 8th floor</span></li>
+        <li><span class="gr-topic">Provable Security</span><span class="gr-room">ECSU Meeting Room, 9th floor</span></li>
+        <li><span class="gr-topic">Quantum</span><span class="gr-room">Room 700, 7th floor</span></li>
+        <li><span class="gr-topic">MPC</span><span class="gr-room">ASU Lounge, 8th floor</span></li>
+        <li><span class="gr-topic">Secret Sharing</span><span class="gr-room">ECSU Seminar, 9th floor</span></li>
+        <li><span class="gr-topic">ZK &amp; Signatures</span><span class="gr-room">CVPR Seminar Room, 8th floor</span></li>
+      </ul>
     </div>
   </div>
 </section>
